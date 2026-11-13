@@ -1,0 +1,6 @@
+[package]
+name = "bitflags-test"
+edition = "2024"
+
+[dependencies]
+bitflags = "2.13.2"
